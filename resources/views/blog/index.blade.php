@@ -22,6 +22,18 @@
 
     <div class="space-y-6">
         <article>
+            <a href="{{ route('blog.show', 'google-review-names-an-employee') }}" class="group block rounded-xl border border-gray-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-indigo-100 transition-all duration-200">
+                <div class="flex items-center gap-3 mb-3">
+                    <span class="inline-flex items-center rounded-full bg-indigo-100 px-3 py-1 text-xs font-medium text-indigo-800">Playbook</span>
+                    <time datetime="2027-01-01" class="text-sm text-gray-400">January 1, 2027</time>
+                </div>
+                <h2 class="text-xl font-bold group-hover:text-indigo-600 transition">When a Google Review Names One of Your Employees: Praise, Blame, and the Conversation You Owe Them</h2>
+                <p class="text-gray-500 mt-2 leading-relaxed">A review that names a staff member changes who you are really answering. Here is how to handle named praise, named complaints, employees who have left, and names that are simply wrong.</p>
+                <span class="inline-flex items-center mt-4 text-sm font-medium text-indigo-600 group-hover:gap-2 gap-1 transition-all">Read article <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></span>
+            </a>
+        </article>
+
+        <article>
             <a href="{{ route('blog.show', 'silent-star-ratings-google-reviews-no-text') }}" class="group block rounded-xl border border-gray-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-indigo-100 transition-all duration-200">
                 <div class="flex items-center gap-3 mb-3">
                     <span class="inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-800">Deep Dive</span>
